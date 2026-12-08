@@ -1,0 +1,9 @@
+[theme]
+base = "light"
+primaryColor = "#1E6FD9"             # azul dos botões, sliders e destaques
+backgroundColor = "#FFFFFF"          # fundo branco
+secondaryBackgroundColor = "#EAF2FD" # azul bem claro (cartões, campos)
+textColor = "#14274E"                # azul-marinho escuro para o texto
+
+[theme.sidebar]
+backgroundColor = "#EAF2FD"          # barra lateral em azul claro
